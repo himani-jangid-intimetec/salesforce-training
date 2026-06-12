@@ -1,0 +1,49 @@
+<!-- <template>
+    <lightning-card title="Plan Details">
+        <template if:true={customer}>
+            <div class="slds-p-around_medium">
+                <p>
+                    <b>Customer: </b>
+                    {customer.Name}
+                </p>
+                <p>
+                    <b>Plan: </b>
+                    {customer.Current_Active_Plan__c}
+                </p>
+                <p>
+                    <b>Price: </b>
+                    {customer.Plan_Detail__r.Price__c}
+                </p>
+                <p>
+                    <b>Discount: </b>
+                    {customer.Plan_Detail__r.Discount_Percentage__c}%
+                </p>
+            </div>
+        </template>
+    </lightning-card>
+</template> -->
+
+<template>
+
+    <lightning-card title="Plan Details">
+
+        <template if:true={customer}>
+
+            <p class="slds-p-around_medium">
+                Customer Selected:
+                {customer.Name}
+            </p>
+
+        </template>
+
+        <template if:false={customer}>
+
+            <p class="slds-p-around_medium">
+                No Customer Selected
+            </p>
+
+        </template>
+
+    </lightning-card>
+
+</template>

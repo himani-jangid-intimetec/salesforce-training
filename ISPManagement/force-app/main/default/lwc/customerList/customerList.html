@@ -1,0 +1,17 @@
+<template>
+    <lightning-card title="Customers">
+        <template
+            for:each={customers}
+            for:item="customer">
+            <div
+                key={customer.Id}
+                class="slds-p-around_small">
+                <lightning-button
+                    label={customer.Name}
+                    value={customer.Id}
+                    onclick={selectCustomer}>
+                </lightning-button>
+            </div>
+        </template>
+    </lightning-card>
+</template>
