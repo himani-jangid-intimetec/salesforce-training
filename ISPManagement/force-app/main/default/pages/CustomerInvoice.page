@@ -1,0 +1,21 @@
+<apex:page controller="InvoiceController" renderAs="pdf">
+    <h1>ISP Customer Invoice</h1>
+    
+    <hr/>
+    
+    <p>
+        Customer Name: {!customer.Name}
+    </p>
+    
+    <p>
+        Active Plan: {!customer.Current_Active_Plan__c}
+    </p>
+    
+    <p>
+        Monthly Bill: {!customer.Monthly_Bill__c}
+    </p>
+    
+    <p>
+        Final Amount: {!customer.Final_Amount_Payable__c}
+    </p>
+</apex:page>
