@@ -1,0 +1,29 @@
+<template>
+    <lightning-card title="Customer Plan History">
+        <lightning-button
+            label="Refresh"
+            slot="actions"
+            onclick={refreshData}>
+        </lightning-button>
+        <template if:true={customer}>
+            <div class="slds-p-around_medium">
+                <p>
+                    <strong>Customer Name:</strong>
+                    {customer.Name}
+                </p>
+                <p>
+                    <strong>Current Plan:</strong>
+                    {customer.Current_Active_Plan__c}
+                </p>
+                <p>
+                    <strong>Plan Price:</strong>
+                    {customer.Plan_Detail__r.Price__c}
+                </p>
+                <p>
+                    <strong>Discount:</strong>
+                    {customer.Plan_Detail__r.Discount_Percentage__c}%
+                </p>
+            </div>
+        </template>
+    </lightning-card>
+</template>

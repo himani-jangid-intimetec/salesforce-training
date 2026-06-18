@@ -1,0 +1,7 @@
+<aura:component
+    implements="flexipage:availableForAllPageTypes,force:hasRecordId">
+
+    <c:customerPlanHistory
+        record-id="{!v.recordId}" />
+
+</aura:component>

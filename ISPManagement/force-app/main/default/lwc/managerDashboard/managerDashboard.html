@@ -1,0 +1,16 @@
+<template>
+    <lightning-card title="Manager Dashboard">
+        <div class="slds-grid">
+            <div class="slds-col slds-size_1-of-2">
+                <c-customer-list
+                    oncustomerselect={handleCustomer}>
+                </c-customer-list>
+            </div>
+            <div class="slds-col slds-size_1-of-2">
+                <c-plan-details
+                    customer={selectedCustomer}>
+                </c-plan-details>
+            </div>
+        </div>
+    </lightning-card>
+</template>
